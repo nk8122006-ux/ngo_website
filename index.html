@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Foundation</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {font-family: Arial, sans-serif;}
+    .navbar {background: #0d6efd;}
+    .navbar .nav-link {color:white !important; font-weight:500;}
+    .navbar .nav-link:hover {color:#ffc107 !important;}
+
+    /* Hero Section */
+    .hero {
+      background:  url('hero.png')  center/cover;
+      
+      color: white;
+      height: 90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+    .hero h1 {font-size:3rem; font-weight:700;}
+    @media(max-width:768px){
+      .hero h1 {font-size:2rem;}
+      .hero {height: 70vh;}
+    }
+
+    
+    .service-card, .about-card {
+      transition: all 0.4s ease;
+      border-radius:15px;
+      overflow:hidden;
+      height:100%;
+      background: #833AB4;
+       background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    }
+    .service-card:hover, .about-card:hover {
+      transform:translateY(-9px); 
+      box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+    }
+    .service-card img, .about-card img {
+      width:100%; 
+      height:220px; 
+      object-fit:cover;
+    }
+
+    /* Footer */
+    footer {background:#212529; color:white; padding:30px 0;}
+    footer a {color:#ffc107; margin:0 10px; font-size:1.2rem;}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">NGO Foundation</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#donate">Donate</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero" class="hero">
+  <div>
+    <h1>Be the Change, Support the Needy</h1>
+    <p class="lead">Together we can build a better future.</p>
+    <a href="#donate" class="btn btn-warning btn-lg">Donate Now</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5 text-center">
+  <div class="container">
+    <h2 class="mb-4">About Us</h2>
+    <p class="lead">Meet our dedicated team and learn about our mission.</p>
+    <div class="row mt-4">
+      <div class="col-md-4 col-sm-6 mb-4">
+        <div class="card about-card">
+          <img src="Er.-Gopal-Singh-digicoders.jpeg" alt="Team">
+          <div class="p-3">
+            <h5>Our Mission</h5>
+            <p>I'm a Senior  Full Stack Developer and Online Trainer with 10+ years of real-world experience in both software development and teaching. I specialize in .NET and .NET Core technologies and love turning complex topics into simple, hands-on lessons that get results.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 mb-4">
+        <div class="card about-card" >
+          <img src="Er.-Himanshusir.jpeg" alt="Healthcare">
+          <div class="p-3">
+            <h5><font background="grey">Eduction</font></h5>
+            <p ><font color="blue">I'm a Senior .NET Full Stack Developer and Online Trainer with 10+ years of real-world experience in both software development and teaching. I specialize in .NET and .NET Core technologies and love turning complex topics into simple, hands-on lessons that get results.</font></p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 mb-4">
+        <div class="card about-card">
+          <img src="WhatsApp Image 2025-08-29 at 19.25.31_4ebf09a6.jpg" alt="Education">
+          <div class="p-3">
+            <h5>Education</h5>
+            <p>I'm a Full Stack Developer and Online Trainer with 10+ years of real-world experience in both software development and teaching. I specialize in .NET and .NET Core technologies and love turning complex topics into simple, hands-on lessons that get results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="mb-4">Our Services</h2>
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="education.png" alt="Education">
+          <div class="p-3">
+            <h4>Education</h4>
+            <p>Providing free study materials and classes for children.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="helthcare.png" alt="Healthcare">
+          <div class="p-3">
+            <h4>Healthcare</h4>
+            <p>Medical camps, health check-ups, and awareness drives.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="distribute.png" alt="Food Distribution">
+          <div class="p-3">
+            <h4>Food Distribution</h4>
+            <p>Supplying meals and nutrition to poor families and children.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="women-empowerment.jpg" alt="Women Empowerment">
+          <div class="p-3">
+            <h4>Women Empowerment</h4>
+            <p>Helping women through education, training, and self-employment programs.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="image.png" alt="Environment">
+          <div class="p-3">
+            <h4>Environment Protection</h4>
+            <p>Tree plantation, waste management, and eco-awareness drives.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card service-card">
+          <img src="diaster.png" alt="Disaster Relief">
+          <div class="p-3">
+            <h4>Disaster Relief</h4>
+            <p>Providing emergency aid and relief during natural calamities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- Donate -->
+<section id="donate" class="py-5 text-center">
+  <div class="container">
+    <h2>Donate Now</h2>
+    <p>Your small help can create a big change.</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=your-upi-id@upi" alt="QR Code" class="mb-3">
+    <form class="row g-3 justify-content-center" action="ngodonationcode.php" method="post">
+      <div class="col-md-4"><input type="text" class="form-control" placeholder="Full Name" name="fname" required></div>
+      <div class="col-md-4"><input type="email" class="form-control" placeholder="Email" name="email" required></div>
+      <div class="col-md-4"><input type="text" class="form-control" placeholder="Address" name="adds" required></div>
+      <div class="col-md-4"><input type="number" class="form-control" placeholder="Amount (₹)" name="amount" required></div>
+      <div class="col-12"><button class="btn btn-primary btn-lg">Submit</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- Likes -->
+<section class="py-5 bg-light text-center">
+  <h2>Our Supporters</h2>
+  <p class="likes"><span id="likeCount">1000</span> People liked ❤</p>
+  <button class="btn btn-success" onclick="addLike()">Like 👍</button>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <form class="p-4 border rounded bg-white shadow" action="contactcode.php" method="post">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" name="name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email"  name="email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message" name="message" required></textarea>
+          </div>
+          <button class="btn btn-success w-100">Send Message</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <!-- Google Map Embed -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.9638590228856!2d80.94701827543925!3d26.904642076651953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd90f852511b%3A0xea3004cdf494ecbb!2sDigiCoders!5e0!3m2!1sen!2sin!4v1756480950120!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <p>&copy; 2025 NGO Foundation | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 
